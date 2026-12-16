@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head><meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Mesa · Universal Logística</title>
+    <script>
+      // aplica o tema antes de desenhar a página (evita piscar branco no modo escuro)
+      (function () {
+        var t = localStorage.getItem('mesa.tema')
+        if (t !== 'claro' && t !== 'escuro') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro'
+        document.documentElement.dataset.tema = t
+      })()
+    </script>
+    <script type="module" crossorigin src="./assets/index-DDKaJH1w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CoIEvJSI.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
